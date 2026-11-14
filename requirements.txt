@@ -1,0 +1,8 @@
+# Analysis and table scripts (Python 3.10+). Training uses pyKT commit eec087e and its
+# own requirements (see https://github.com/pykt-team/pykt-toolkit).
+numpy>=1.26
+pandas>=2.1
+pyarrow>=15
+scikit-learn>=1.4
+matplotlib>=3.8
+torch>=2.1

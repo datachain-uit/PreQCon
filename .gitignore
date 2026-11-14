@@ -1,0 +1,17 @@
+data/
+.venv/
+tests/parquet
+tests/bootstrap/runs
+__pycache__/
+*.pyc
+tests/bootstrap/test.csv
+results/runs/**/*.parquet
+results/runs/**/*.ckpt
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
