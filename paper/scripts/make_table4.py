@@ -1,4 +1,6 @@
-# make_table4.py – sinh Table 4 (ΔAUC theo nhóm câu) cho cả hai backbone (12/11).
+# make_table4.py – sinh Table 4 (ΔAUC theo nhóm câu) cho cả hai backbone (12/11; sửa
+# 15/11: tiêu đề \makecell, nhãn “1st graded”, thêm hai dòng nhiều KC, dấu phẩy trong
+# nhãn không còn bị đổi thành \,). Kết quả phải trùng từng byte với Table 4 của bài.
 # Cột DKT-PQC − DKT lấy từ summary/strata.csv (cặp "C − A", 15 lần chạy); cột
 # simpleKT-PQC − simpleKT lấy từ summary_skt/strata.csv (cặp "C − pyKT", 5 lần chạy).
 # --repeat_folds (tùy chọn): file *_folds.csv của repeat_diag.py; thêm khối "lặp liền kề"
@@ -21,13 +23,22 @@ ROWS = [  # (nhãn trong bài, nhóm trong strata.csv)
     ("multi-KC / 1 KC", "cheo=nhiều KC / trước 1 KC"),
     ("multi-KC / multi-KC", "cheo=nhiều KC / trước nhiều KC"),
     None,
-    ("1 KC / first graded question", "cheo=1 KC / trước không rõ"),
-    ("multi-KC / first graded question", "cheo=nhiều KC / trước không rõ"),
-    ("all first graded questions", "cau_truoc=không rõ"),
+    ("1 KC / 1st graded", "cheo=1 KC / trước không rõ"),
+    ("multi-KC / 1st graded", "cheo=nhiều KC / trước không rõ"),
+    ("all 1st graded", "cau_truoc=không rõ"),
 ]
 REPEAT = [("immediate repeat / all", "lặp liền kề"), ("not a repeat / all", "không lặp"),
-          ("1 KC, immediate repeat", "1 KC, lặp liền kề"),
-          ("1 KC, not a repeat", "1 KC, không lặp")]
+          ("1 KC immediate repeat", "1 KC, lặp liền kề"),
+          ("1 KC not a repeat", "1 KC, không lặp"),
+          ("multi-KC immediate repeat", "nhiều KC, lặp liền kề"),
+          ("multi-KC not a repeat", "nhiều KC, không lặp")]
+HEAD = [r"Target / previous question & \#questions",
+        r"  & \makecell[l]{DKT-PQC $-$ DKT\\(of 15)}",
+        r"  & \makecell[l]{simpleKT-PQC\\$-$ simpleKT (of 5)} \\"]
+
+
+def count(n):
+    return f"{n:,}".replace(",", r"\,")           # 961\,716; chỉ đổi dấu phẩy của số
 
 
 def num(v):
@@ -69,9 +80,7 @@ def repeat_cells(path):
 
 def main(a):
     dkt, skt = from_strata(a.dkt, a.dkt_pair), from_strata(a.skt, a.skt_pair)
-    lines = [r"\begin{tabular}{@{}l r l l@{}}", r"\toprule",
-             r"Target / previous question & \#questions & DKT-PQC $-$ DKT (of 15)"
-             r" & simpleKT-PQC $-$ simpleKT (of 5) \\", r"\midrule"]
+    lines = [r"\begin{tabular}{@{}l r l l@{}}", r"\toprule", *HEAD, r"\midrule"]
     for row in ROWS:
         if row is None:
             lines.append(r"\midrule")
@@ -81,16 +90,15 @@ def main(a):
         c2, n2 = strata_cell(skt, nhom)
         if n1 != n2:
             raise SystemExit(f"{nhom}: số câu khác nhau ({n1} và {n2})")
-        lines.append(f"{label} & {n1:,}".replace(",", r"\,") + f" & {c1} & {c2} \\\\")
+        lines.append(f"{label} & {count(n1)} & {c1} & {c2} \\\\")
     if a.repeat_folds:
         rep = repeat_cells(a.repeat_folds)
         lines.append(r"\midrule")
         for label, nhom in REPEAT:
-            if nhom not in rep:
-                print(f"bỏ dòng '{label}': {a.repeat_folds} không có nhóm '{nhom}'")
-                continue
+            if nhom not in rep:                        # thiếu nhóm: dừng, không bỏ dòng
+                raise SystemExit(f"{a.repeat_folds}: không có nhóm '{nhom}'")
             c, n = rep[nhom]
-            lines.append(f"{label} & {n:,}".replace(",", r"\,") + f" & -- & {c} \\\\")
+            lines.append(f"{label} & {count(n)} & -- & {c} \\\\")
     lines += [r"\bottomrule", r"\end{tabular}"]
     open(a.out, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("\n".join(lines))
