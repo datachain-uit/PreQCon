@@ -1,0 +1,8 @@
+/home/nhatanh/nhatanh/project/as2009/pykt-toolkit/data/assist2009/test_sequences.csv: 904 dòng, 53172 nhóm theo is_repeat
+  nhóm gộp (exact): 0  -> ĐẠT (G1-e)
+  chỗ quy ước merged gộp hai lần trả lời: 6
+  cửa sổ bắt đầu giữa một câu (is_repeat = 1 ở vị trí 0): 26
+/home/nhatanh/nhatanh/project/as2009/pykt-toolkit/data/assist2009/train_valid_sequences.csv: 3757 dòng, 229588 nhóm theo is_repeat
+  nhóm gộp (exact): 0  -> ĐẠT (G1-e)
+  chỗ quy ước merged gộp hai lần trả lời: 18
+  cửa sổ bắt đầu giữa một câu (is_repeat = 1 ở vị trí 0): 121

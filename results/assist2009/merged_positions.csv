@@ -1,0 +1,2 @@
+dataset,test_csv,n_sequences,rows_total,attempts_total,avg_kc_per_attempt,merged_attempts_all,pct_merged_all_positions,graded_attempts,merged_attempts_graded,pct_merged_graded,merged_rows,pct_merged_rows,anomalies_is_repeat
+assist2009,/home/nhatanh/nhatanh/project/as2009/pykt-toolkit/data/assist2009/test_sequences.csv,904,62808,53146,1.181801076280435,6,0.011289654912881496,53146,6,0.011289654912881496,9,0.014329384791746275,31

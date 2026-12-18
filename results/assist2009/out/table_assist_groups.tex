@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\color{blue}
+\caption{PQC $-$ baseline on ASSIST2009 by question group (5 folds, seed 42, student-level paired bootstrap). Cells give $\Delta$ and, in brackets, the runs with a positive difference, then the runs with CI above / below 0. For Brier and ECE, a negative $\Delta$ is an improvement. Bold: clear differences (Sect.~\ref{sec:stat}).}
+\label{tab:assist-groups}
+\scriptsize
+\begin{tabular}{llrccc}
+\hline
+Comparison & Target question & \#questions & $\Delta$AUC & $\Delta$Brier & $\Delta$ECE\\
+\hline
+DKT-PQC $-$ DKT & 1 KC & 44\,252 & $-0.0005$ (2;0/0) & $-0.0002$ (1;0/1) & $-0.0021$ (1;0/1)\\
+DKT-PQC $-$ DKT & Multi-KC & 8\,126 & $\mathbf{+0.0294}$ (5;5/0) & $\mathbf{-0.0099}$ (0;0/5) & $\mathbf{-0.0182}$ (0;0/4)\\
+\hline
+simpleKT-PQC $-$ simpleKT & 1 KC & 44\,252 & $\mathbf{+0.0091}$ (5;5/0) & $\mathbf{-0.0053}$ (0;0/5) & $-0.0114$ (1;1/4)\\
+simpleKT-PQC $-$ simpleKT & Multi-KC & 8\,126 & $\mathbf{+0.0454}$ (5;5/0) & $\mathbf{-0.0344}$ (0;0/5) & $\mathbf{-0.0901}$ (0;0/5)\\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,2 @@
+run_id,model,variant,fold,seed,auc,acc,rmse,brier,ece,auprc_wrong,f1_wrong,n_epochs,sec_per_epoch,train_time_s,peak_mem_gb,n_params,preds_path,preds_raw_path
+DKT_A_f1_s42_20261213-0438,DKT,A,1.0,42,0.753301,0.723281,0.431496,0.186189,0.017036,0.654312,0.529385,21.0,1.136351,23.863379,0.33245,290923.0,DKT_A_f1_s42_20261213-0438/preds.parquet,DKT_A_f1_s42_20261213-0438/preds_raw.parquet

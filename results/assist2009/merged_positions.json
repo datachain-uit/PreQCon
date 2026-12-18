@@ -1,0 +1,16 @@
+{
+  "dataset": "assist2009",
+  "test_csv": "/home/nhatanh/nhatanh/project/as2009/pykt-toolkit/data/assist2009/test_sequences.csv",
+  "n_sequences": 904,
+  "rows_total": 62808,
+  "attempts_total": 53146,
+  "avg_kc_per_attempt": 1.181801076280435,
+  "merged_attempts_all": 6,
+  "pct_merged_all_positions": 0.011289654912881496,
+  "graded_attempts": 53146,
+  "merged_attempts_graded": 6,
+  "pct_merged_graded": 0.011289654912881496,
+  "merged_rows": 9,
+  "pct_merged_rows": 0.014329384791746275,
+  "anomalies_is_repeat": 31
+}

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\color{blue}
+\caption{Results on ASSIST2009 (5 folds, seed 42, same hyperparameters as on XES3G5M). AUC and ECE are means $\pm$ sd over the 5 runs. $\Delta$ = PQC $-$ baseline from the student-level paired bootstrap, followed by (runs with a positive difference; runs with CI above / below 0). For Brier and ECE, a negative $\Delta$ is an improvement. Bold: clear differences (Sect.~\ref{sec:stat}). simpleKT-PQC is the grouping variant.}
+\label{tab:assist}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\hline
+Model & Runs & AUC & ACC & Brier & ECE & Params\\
+\hline
+DKT & 5 & 0.7539 $\pm$ 0.0004 & 0.7243 & 0.1859 & 0.0164 $\pm$ 0.0051 & 290\,923\\
+DKT-PQC & 5 & 0.7581 $\pm$ 0.0008 & 0.7277 & 0.1842 & 0.0133 $\pm$ 0.0066 & 290\,923\\
+simpleKT & 5 & 0.7703 $\pm$ 0.0017 & 0.7285 & 0.1869 & 0.0672 $\pm$ 0.0062 & 5\,576\,449\\
+simpleKT-PQC & 5 & 0.7868 $\pm$ 0.0019 & 0.7402 & 0.1772 & 0.0438 $\pm$ 0.0156 & 5\,576\,449\\
+\hline
+\multicolumn{7}{l}{DKT-PQC $-$ DKT: AUC $\mathbf{+0.0041}$ (5;5/0), Brier $\mathbf{-0.0017}$ (0;0/5), ECE $-0.0031$ (1;0/3)}\\
+\multicolumn{7}{l}{simpleKT-PQC $-$ simpleKT: AUC $\mathbf{+0.0165}$ (5;5/0), Brier $\mathbf{-0.0098}$ (0;0/5), ECE $-0.0233$ (1;0/4)}\\
+\hline
+\end{tabular}
+\end{table}
