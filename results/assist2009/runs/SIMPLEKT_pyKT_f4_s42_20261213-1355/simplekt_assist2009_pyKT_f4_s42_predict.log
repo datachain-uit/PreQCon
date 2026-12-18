@@ -1,0 +1,39 @@
+model_name: simplekt, emb_type: qid
+Start preprocessing ../data/assist2009/qwin_8s_0.csv fold: _-1...
+/kaggle/working/pykt-toolkit/pykt/datasets/data_loader.py:151: UserWarning: The torch.cuda.*DtypeTensor constructors are no longer recommended. It's best to use methods such as torch.tensor(data, dtype=*, device='cuda') to create tensors. (Triggered internally at /pytorch/torch/csrc/tensor/python_tensor.cpp:78.)
+  dori[key] = LongTensor(dori[key])
+interaction_num: 6362
+file path: ../data/assist2009/qwin_8s_0.csv, qlen: 2965, clen: 2965, rlen: 2965
+shard 0: 5389 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_1.csv fold: _-1...
+interaction_num: 9465
+file path: ../data/assist2009/qwin_8s_1.csv, qlen: 5160, clen: 5160, rlen: 5160
+shard 1: 7943 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_2.csv fold: _-1...
+interaction_num: 6146
+file path: ../data/assist2009/qwin_8s_2.csv, qlen: 2295, clen: 2295, rlen: 2295
+shard 2: 5316 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_3.csv fold: _-1...
+interaction_num: 6815
+file path: ../data/assist2009/qwin_8s_3.csv, qlen: 3478, clen: 3478, rlen: 3478
+shard 3: 5826 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_4.csv fold: _-1...
+interaction_num: 9757
+file path: ../data/assist2009/qwin_8s_4.csv, qlen: 5110, clen: 5110, rlen: 5110
+shard 4: 8288 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_5.csv fold: _-1...
+interaction_num: 6469
+file path: ../data/assist2009/qwin_8s_5.csv, qlen: 3216, clen: 3216, rlen: 3216
+shard 5: 5407 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_6.csv fold: _-1...
+interaction_num: 9832
+file path: ../data/assist2009/qwin_8s_6.csv, qlen: 5502, clen: 5502, rlen: 5502
+shard 6: 8225 câu hỏi
+Start preprocessing ../data/assist2009/qwin_8s_7.csv fold: _-1...
+interaction_num: 7036
+file path: ../data/assist2009/qwin_8s_7.csv, qlen: 2884, clen: 2884, rlen: 2884
+shard 7: 5984 câu hỏi
+770 học sinh, 52378 câu hỏi được chấm
+windowauclate_mean = 0.771432
+windowacclate_mean = 0.727977
+predict_s=357

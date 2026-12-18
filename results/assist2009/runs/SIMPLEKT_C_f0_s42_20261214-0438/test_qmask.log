@@ -1,0 +1,10 @@
+model_name: simplekt, emb_type: qid
+model_name: simplekt, emb_type: qid
+model_name: simplekt, emb_type: qid_qmask
+ĐẠT  1. emb_type qid giống pyKT gốc: chênh lớn nhất 0.00e+00
+ĐẠT  2. câu 1 KC: qid_qmask = qid: chênh lớn nhất 0.00e+00
+ĐẠT  3. không rò rỉ trong câu (qid_qmask): KC cùng câu 0.00e+00, câu kế tiếp ít nhất 5.17e-04
+ĐẠT  4. đối chứng dương (qid rò rỉ): KC thứ 2 cùng câu đổi 3.45e-03
+model_name: simplekt, emb_type: qid_qmask
+ĐẠT  5. overfit một batch (qid_qmask): loss 0.695 -> 0.0000
+KẾT QUẢ: ĐẠT cả 5
