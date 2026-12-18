@@ -37,6 +37,13 @@ trained them.
 | `tests/overfit/`, `tests/sanity_check/` | Overfitting, shuffled-label and intervention checks (Table 5) |
 | `paper/scripts/`, `paper/tables/`, `paper/figures/` | Scripts that produce Tables 2–4 and Fig. 1 from the CSV files, and their outputs |
 | `src/`, `notebooks/`, `results/new-kaggle/DKT/`, `results/new-kaggle/DKVMN/`, `results/new-kaggle/cusDKT/cus-dkt-kc-level.ipynb`, `tests/test_*.ipynb` | Early experiments and copies of pyKT models, not used in the paper |
+|`results/assist2009/out/*.csv`| Data for Section 6.6 and Table 6: bootstrap results on ASSIST2009 for the full test set, by question group, and by KC position.|
+|`results/xes3g5m/out/*.csv`| Data for bootstrap KC position results on XES3G5M.|
+|`results/exact_boundary/out/*.csv`| Data for simpleKT-PQC-exact and simpleKT-PQC-grouping (Table 5, Sect. 6.5)|
+|`results/exact_boundary/make_table_exact_group.py`| Make Table 5|
+|`results/val_minus_test/*.csv`| Data for "Validation in pyKT”: 0.046–0.052 and −0.003 to −0.002|
+|`scripts/val_minus_test.py`| Script to generate the CSV files in `results/val_minus_test/*.csv`.|
+
 
 ## Reproducing the tables and the figure
 
