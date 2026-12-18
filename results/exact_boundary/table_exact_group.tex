@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\color{blue}
+\caption{simpleKT-PQC with explicit attempt boundaries (exact) vs.\ grouping consecutive identical question IDs (grouping), both trained in our re-implemented pipeline (5 folds, seed 42). $\Delta$AUC = exact $-$ grouping, followed by (folds with a positive difference; folds with CI above / below 0). Bold: clear differences (Sect.~\ref{subsec:boot}). The re-implemented pipeline alone changes AUC by $+0.0014$ relative to pyKT, so values are comparable only within this table.}
+\label{tab:repeats}
+\scriptsize
+\begin{tabular}{lrc}
+\hline
+Subset & \#questions & $\Delta$AUC (positive; CI above/below 0)\\
+\hline
+All & 1\,099\,197 & $\mathbf{+0.0019}$ (5;5/0)\\
+Immediate repeats & 10\,424 & $\mathbf{+0.1702}$ (5;5/0)\\
+Single-KC, non-repeat & 952\,201 & $\mathbf{+0.0002}$ (5;4/0)\\
+Multi-KC, non-repeat & 136\,572 & $-0.0001$ (2;0/1)\\
+\hline
+\end{tabular}
+\end{table}
